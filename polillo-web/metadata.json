@@ -1,0 +1,5 @@
+{
+  "name": "Polillo Rides",
+  "description": "A modern, mobile-first admin dashboard for managing a motorcycle ride-booking service. It allows administrators to oversee bookings, manage riders and passengers, and view insightful reports.",
+  "requestFramePermissions": []
+}
